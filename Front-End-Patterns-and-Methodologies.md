@@ -6,9 +6,11 @@
 ```
 
 ## CSS formatting
-[Idiomatic CSS](https://github.com/necolas/idiomatic-css)
-Indentation: 2-spaces tab
-Properties order:
+### [Idiomatic CSS](https://github.com/necolas/idiomatic-css)
+
+### Indentation: 2-spaces tab
+
+### Properties grouped by type:
 position, display
 font
 margin, padding
