@@ -1,10 +1,12 @@
 ## BEM Methodology
-.block
-.block--alt
-.block__child
+```
+.block {..}
+.block--alt {..}
+.block__child {..}
+```
 
 ## CSS formatting
-https://github.com/necolas/idiomatic-css
+[Idiomatic CSS](https://github.com/necolas/idiomatic-css)
 Indentation: 2-spaces tab
 Properties order:
 position, display
